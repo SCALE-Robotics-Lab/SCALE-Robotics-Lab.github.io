@@ -106,7 +106,7 @@ masters:
     bio: "My research interests include learning interpretable multi-agent behavior from demonstration, and using world models to ground robot policies."
   - name: "Chien-Hsin Chen"
     role: "M.S. Student"
-    photo: "/assets/img/placeholder-avatar.svg"  # TODO: replace with a real photo
+    photo: "/assets/img/chen_chienhsin.jpg"
     github: "https://github.com/chienhsinch"
     linkedin: "https://www.linkedin.com/in/chienhsinch/"
     bio: "My research interests lie in the fields of multi-agent reinforcement learning, online learning, and game theory."
