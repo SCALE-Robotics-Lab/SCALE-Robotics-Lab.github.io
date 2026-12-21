@@ -26,14 +26,6 @@ phd:
     linkedin: "https://www.linkedin.com/in/weisheng0220/"
     bio: "My research focuses on human–AI collaboration and cooperative multi-agent reinforcement learning, with the goal of enabling learning-based agents to coordinate effectively and robustly in complex, human-rich dynamic environments."
 
-  - name: "Guanyan Ou"
-    role: "Ph.D. Student"
-    photo: "/assets/img/ou.jpg"
-    website: "https://au-gy.github.io/"
-    github: "https://github.com/au-gy"
-    linkedin: "https://www.linkedin.com/in/guanyanou/"
-    bio: "My research focuses on the robustness of multi-agent systems, leveraging a background in adversarial attacks, computer vision, and language models with the goal of developing resilient collaborative robotic systems."
-
   - name: "Xinchen Jin"
     role: "Ph.D. Student"
     photo: "/assets/img/jin.png"
