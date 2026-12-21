@@ -1,5 +1,12 @@
 - date: "Dec 2026"
   description: |
+    We had two papers accepted to ICLR 2027. Big congrats to the authors!
+    <ul class="news-paper-list">
+      <li><a href="https://arxiv.org/abs/2609.36540">Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment</a></li>
+      <li><a href="https://openreview.net/forum?id=B9LfBribE6">ART: Auxiliary Representation Transfer for Multi-Agent Policy Optimization</a></li>
+    </ul>
+- date: "Dec 2026"
+  description: |
     We had one paper accepted to AAAI 2027. Big congrats to the authors!
     <ul class="news-paper-list">
       <li>Learning Zero-Shot Coordination via a Scalable Two-Stage Coordination Shaping Framework</li>

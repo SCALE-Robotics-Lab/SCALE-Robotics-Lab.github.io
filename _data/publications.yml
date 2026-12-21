@@ -95,6 +95,76 @@
   selected: true
   equal_contribution: false
 
+- id: moondra2027art
+  image: /assets/img/publications/blank-publication.svg
+  image_placeholder: true
+  title: "ART: Auxiliary Representation Transfer for Multi-Agent Policy Optimization"
+  authors:
+    - name: "Harshit Moondra"
+    - name: "Rohan Paleja"
+      me: true
+  venue_short: "ICLR"
+  venue_full: "International Conference on Learning Representations (ICLR), 2027."
+  year: 2027
+  bibtex: |
+    @inproceedings{moondra2027art,
+      title = {{ART}: Auxiliary Representation Transfer for Multi-Agent Policy Optimization},
+      author = {Harshit Moondra and Rohan Paleja},
+      booktitle = {International Conference on Learning Representations ({ICLR})},
+      year = {2027},
+      url = {https://openreview.net/forum?id=B9LfBribE6}
+    }
+  badge_class: "light-blue darken-1"
+  badge_url: "https://iclr.cc/"
+  links:
+    - name: "Abstract"
+      url: "#moondra2027art-abstract"
+    - name: "PDF"
+      url: "https://openreview.net/pdf?id=B9LfBribE6"
+    - name: "OpenReview"
+      url: "https://openreview.net/forum?id=B9LfBribE6"
+  abstract: |
+    Actor-critic methods in multi-agent reinforcement learning (MARL) typically rely solely on scalar rewards to shape actor representations. This narrow training signal leaves rich joint system dynamics unexploited, which severely limits performance and adaptability, especially under partial observability. We overcome this by introducing Auxiliary Representation Transfer (ART), a novel framework that aligns decentralized actor features with the predictive latent coordinates of a centralized Koopman autoencoder. Unlike prior methods that distill value or privileged information into the actor through auxiliary tasks, ART uses a bilinear Koopman model of the joint dynamics to construct linearly evolving targets, which a linear auxiliary head regresses during training. Crucially, this transfer requires no execution-time overhead and leaves the actors' local observations and network architectures entirely unchanged. Experiments on Multi-Agent MuJoCo demonstrate that ART substantially improves the sample efficiency and final performance of Multi-Agent Proximal Policy Optimization (MAPPO). Notably, ART yields up to a 76% performance gain on Ant under full observation and more than doubles the final return on Ant 2 × 4 under partial observation.
+  topics: ["Multi-Agent Reinforcement Learning"]
+  selected: true
+  equal_contribution: false
+
+- id: zoellner2027reactive
+  image: /assets/img/publications/blank-publication.svg
+  image_placeholder: true
+  title: "Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment"
+  authors:
+    - name: "Moritz Zoellner"
+    - name: "Reece O'Mahoney"
+    - name: "Ioannis Havoutis"
+    - name: "Rohan Paleja"
+      me: true
+  venue_short: "ICLR"
+  venue_full: "International Conference on Learning Representations (ICLR), 2027."
+  year: 2027
+  bibtex: |
+    @inproceedings{zoellner2027reactive,
+      title = {Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment},
+      author = {Moritz Zoellner and Reece O'Mahoney and Ioannis Havoutis and Rohan Paleja},
+      booktitle = {International Conference on Learning Representations ({ICLR})},
+      year = {2027},
+      url = {https://arxiv.org/abs/2609.36540}
+    }
+  badge_class: "light-blue darken-1"
+  badge_url: "https://iclr.cc/"
+  links:
+    - name: "Abstract"
+      url: "#zoellner2027reactive-abstract"
+    - name: "PDF"
+      url: "https://arxiv.org/pdf/2609.36540"
+    - name: "arXiv"
+      url: "https://arxiv.org/abs/2609.36540"
+  abstract: |
+    Generalist robot policies such as vision-language-action models (VLAs) have achieved remarkable generalization, but their inference delays can conflict with the demands of real-time control. Asynchronous execution avoids pauses between action chunks by predicting the next sequence of actions while the robot carries out the previous one. In this paper, we study whether asynchronous execution produces the same action distribution as the original VLA. We find that, for non-Markovian demonstrations, asynchronous execution can produce a fundamentally different action distribution, which can limit the policy's reactivity. In our method, we seek to restore this reactivity by aligning the asynchronously produced action distribution with that of the original VLA through two complementary mechanisms. First, Recursive Flow-Field Distillation trains the asynchronous policy using the VLA's action-generation flow. We characterize the learned distribution theoretically and show experimentally that our asynchronous policy can generate nearly the full range of actions the original VLA would produce, while existing asynchronous methods recover only a fraction of that range. Second, Propose-Resolve prepares multiple action sequences asynchronously and uses the latest observation to select among them based on a lightweight approximation of their likelihood under the VLA's action distribution. Our resulting method matches the original VLA's success on LIBERO and retains about 80% of its success on RoboMimic, about 30 percentage points more than existing asynchronous methods.
+  topics: ["Robotics"]
+  selected: true
+  equal_contribution: false
+
 # Accepted conference papers, 2026
 - id: gagvani2026corl
   image: /assets/img/publications/gagvani2026corl.png
